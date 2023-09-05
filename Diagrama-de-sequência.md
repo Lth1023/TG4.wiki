@@ -1,0 +1,1 @@
+https://github.com/HenriqueHuang/PPADS/blob/main/wiki_image/Diagramadesequencia.jpg
